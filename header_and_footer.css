@@ -1,0 +1,178 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --Bistre: #402512;
+  --Engineering-orange: #C62300;
+  --Orange-web: #F4A30A;
+  --Beige: #FBFDE7;
+}
+
+
+header{
+  border-bottom: 3px solid var(--Bistre);
+  background-color: var(--Beige);
+  line-height: 70px; /*altura del header y centrado*/
+  position: sticky;
+  top: 0;
+  font-size: 20px;
+  z-index: 1;
+}
+
+/* header img, header nav{
+  display: inline-block;
+} */
+
+/*ocultar barra naevegación*/
+header nav{
+  display: none;
+}
+
+header img[alt="logo-principal"]{
+    width: 60px;
+    position: relative;
+    top: 15px;
+    left: 5px;
+}
+
+header img[alt="menu"]{
+  width: 30px;
+  position: absolute;
+  right: 15px;
+  top: 20px;
+}
+
+header nav a{
+    color: var(--Bistre);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+header nav a:hover{
+    text-decoration: underline;
+}
+
+header nav a:nth-of-type(4), footer{
+  background-color: var(--Bistre);
+}
+
+header nav a:nth-of-type(4){
+  color: var(--Beige);
+  border: 1px solid var(--Bistre);
+  border-radius: 1em;
+  padding: 4px 4px;
+}
+
+/*footer*/
+footer{
+  padding: 10px 0 0 30px;
+  height: 100px;
+}
+
+.footer-links, .footer-social {
+  display: inline-block;
+}
+
+.footer-links a{
+  display: block;
+}
+
+.footer-links a, .footer-social h3{
+  color: var(--Beige);
+  padding-bottom: 10px;
+  
+}
+
+.footer-social{
+    position: absolute;
+    right: 35px;
+}
+
+.footer-social img{
+  width: 35px;
+}
+
+.footer-social nav a{
+  padding-left: 5px;
+}
+
+.footer-social nav a:nth-of-type(1) img{
+  width: 30px;
+}
+.footer-social nav a:nth-of-type(2) img{
+  width: 28px;
+}
+
+.footer-social nav a:nth-of-type(3) img{
+  width: 38px;
+}
+
+.footer-social nav a:nth-of-type(4) img{
+  width: 37px;
+}
+
+
+@media(min-width: 577px) and (max-width: 1024px){ /*tablet*/
+
+    /*header*/    
+    header nav{
+        /* display: initial; */
+    }
+
+    /*footer*/
+    footer{
+        padding: 10px 0 0 10%;
+    }
+
+    .footer-social{
+        right: 15%;
+    }
+
+}
+
+
+@media (min-width: 1025px){ /*PC*/
+
+    /*header*/    
+    header nav{
+        display: initial;
+        position: absolute;
+        right: 5%;
+    }
+
+    header nav a{
+        padding-left: 28px;
+    }
+
+    header nav a:nth-of-type(4){
+        margin-left: 15px;
+    }  
+
+    header img[alt="menu"]{
+        display: none;
+    }
+
+    
+    /*footer*/
+    footer{
+        padding: 10px 0 0 5%;
+    }
+
+    .footer-links a{
+        display: inline-block;
+        position: relative;
+        top: 30px;
+        padding-left: 55px;
+        font-size: 20px;
+    }
+
+    .footer-social{
+        right: 10%;
+    }
+
+
+
+}
