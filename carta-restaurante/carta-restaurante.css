@@ -1,0 +1,181 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* background-color: var(--Beige); */
+}
+
+:root{
+  --Bistre: #402512;
+  --Engineering-orange: #C62300;
+  --Orange-web: #F4A30A;
+  --Beige: #FBFDE7;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--Beige);
+}
+
+.tabs{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+hr{
+    /* border: none; */
+    border: 2px solid var(--Bistre);
+    margin: 10px 0;
+    /* height: 5px; */
+}
+
+main{
+    align-self: center;
+    width: 90%;
+     color: var(--Bistre);
+}
+
+h1, h2{
+    text-align: center;
+}
+
+
+img[alt="recomendadas"]{  /*solo hay img dentro*/
+    width: 100%;
+    border-radius: 14px;
+}
+
+.menu-item{
+    display: flex;
+    gap: 20px;
+    border: solid 4px var(--Orange-web);
+    border-radius: 14px;
+    padding: 5px;
+    margin: 10px 0;
+    /* margin: 0; */
+}
+
+.menu-item.hidden{
+    display: none;
+}
+
+.menu-list.hidden{
+  display: none;
+}   
+
+.menu-item2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+    gap: 15px;
+}
+
+.priceAndButton{
+    display: flex;
+    gap: 30px;
+}
+
+button{
+    border-radius: 15px;
+    border-style: none;
+    padding: 5px 7px;
+    background-color: var(--Beige);
+    font-size: 18px;
+}
+
+.red1, .btn-order{
+    border: solid 2px var(--Engineering-orange);
+    background-color: var(--Engineering-orange);
+    color: var(--Beige);
+}
+
+.btn-order{
+    font-size: 10px;
+}
+
+.red{
+    border: solid 2px var(--Engineering-orange);
+}
+
+
+.brown1 {
+    background-color: var(--Bistre);
+    color: var(--Beige);
+    border: solid 2px var(--Bistre);
+}
+
+.brown{
+    border: solid 2px var(--Bistre);
+}
+
+.menu-item-price{
+    color: var(--Engineering-orange);
+    font-weight: bold;
+}
+
+@media(min-width: 577px) and (max-width: 1024px){ /*tablet*/
+    /* main{background-color: red;} */
+
+    .menu-list{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    article{
+        flex: 0 1 calc(50% - 20px);
+        display: flex;
+    }
+
+    .menu-item1{
+        /* width: 40%; */
+    }
+
+    .menu-item2{
+        /* width: 60%; */
+    }
+    
+}
+
+
+@media (min-width: 900px){ /*PC*/
+    /* main{background-color: red;} */
+
+    .tab button{
+        font-size: 25px;
+    }
+
+    .tabs{
+        display: flex;
+        flex-direction: row;
+        /* justify-content: center; */
+        gap: 30px;
+        margin: 15px;
+    }
+
+    .menu-list{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    article{
+        flex: 0 1 calc(33% - 20px);
+        display: flex;
+    }
+
+    .menu-item1{
+        /* width: 40%; */
+    }
+
+    .menu-item2{
+        /* width: 60%; */
+    }
+
+
+}

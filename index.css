@@ -104,7 +104,7 @@ article img[alt="recomendadas"]{
   border-radius: 1em;
 }
 
-.btn-order, .btn-menu{
+.btn-order, .btn-menu, a{
   color: var(--Beige);
 }
 
