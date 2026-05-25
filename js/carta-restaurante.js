@@ -1,6 +1,4 @@
-// -----------------------------
-// FILTRO POR CATEGORÍAS
-// -----------------------------
+//Filtro por categorías y tipos 
 const botonesCategorias = document.querySelectorAll('.tabs button[data-target]');
 const listasMenu = document.querySelectorAll('.menu-list');
 const botonesTipos = document.querySelectorAll('.tipo');
@@ -14,9 +12,9 @@ function filtrarTipos() {
 
   listaVisible.querySelectorAll('.menu-item').forEach(item => {
     if (tipoActual === "todos" || item.classList.contains(tipoActual)) {
-      item.classList.remove("hidden");
+      item.classList.remove("hiddenn");
     } else {
-      item.classList.add("hidden");
+      item.classList.add("hiddenn");
     }
   });
 }
@@ -26,25 +24,25 @@ botonesCategorias.forEach(boton => {
   boton.addEventListener('click', () => {
 
     // Estilos visuales
-    botonesCategorias.forEach(b => b.classList.remove('active', 'red1'));
-    boton.classList.add('active', 'red1');
+    botonesCategorias.forEach(b => b.classList.remove('active1', 'red1'));
+    boton.classList.add('active1', 'red1');
 
     // Mostrar categoría seleccionada
     categoriaActual = boton.dataset.target;
 
     listasMenu.forEach(lista => {
       if (lista.id === categoriaActual) {
-        lista.classList.remove("hidden");
+        lista.classList.remove("hiddenn");
       } else {
-        lista.classList.add("hidden");
+        lista.classList.add("hiddenn");
       }
     });
 
     // Reiniciar tipos a "Todos"
     tipoActual = "todos";
-    botonesTipos.forEach(b => b.classList.remove('active', 'brown1'));
-    document.querySelector('[data-type="todos"]').classList.add('active', 'brown1');
-
+    botonesTipos.forEach(b => b.classList.remove('active1', 'brown1'));
+    document.querySelector('[data-type="todos"]').classList.add('active1', 'brown1');
+    
     filtrarTipos();
   });
 });
@@ -54,8 +52,8 @@ botonesTipos.forEach(boton => {
   boton.addEventListener('click', () => {
 
     // Estilos visuales
-    botonesTipos.forEach(b => b.classList.remove('active', 'brown1'));
-    boton.classList.add('active', 'brown1');
+    botonesTipos.forEach(b => b.classList.remove('active1', 'brown1'));
+    boton.classList.add('active1', 'brown1');
 
     // Guardar tipo actual
     tipoActual = boton.dataset.type;
@@ -65,5 +63,5 @@ botonesTipos.forEach(boton => {
 });
 
 // Activar estado inicial
-document.getElementById("hamburguesas").classList.remove("hidden");
+document.getElementById("hamburguesas").classList.remove("hiddenn");
 filtrarTipos();

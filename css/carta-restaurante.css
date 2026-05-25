@@ -58,11 +58,11 @@ img[alt="recomendadas"]{  /*solo hay img dentro*/
     /* margin: 0; */
 }
 
-.menu-item.hidden{
+.menu-item.hiddenn{
     display: none;
 }
 
-.menu-list.hidden{
+.menu-list.hiddenn{
   display: none;
 }   
 

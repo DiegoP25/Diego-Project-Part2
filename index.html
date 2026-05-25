@@ -4,25 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pagina Principal</title>
-  <link rel="stylesheet" href="index.css">
-  <link rel="stylesheet" href="header_and_footer.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/header_and_footer.css">
+  <link rel="stylesheet" href="css/carta-restaurante.css">
 </head>
 <body>
   
   <header>
 
-    <a href="index.html">
-    <img src="./img/logo-principal/burger-point-fondo-claro.png" alt="logo-principal">
-    </a>
+    <button data-page="index" class="logo-btn">
+      <img src="./img/logo-principal/burger-point-fondo-claro.png" alt="logo-principal">
+    </button>
 
-    <nav>
-      <a href="">Inicio</a>
-      <a href="">Contacto</a>
-      <a href="">Sobre Nosotros</a>
-      <a href="">Iniciar Sesión</a>
+    <nav class="main-nav"> <!--data-page="home" es una referencia al ID home--->
+    <!--es como decir: cuando se haga click en este botón, se mostrará la sección con id="home"-->
+      <button data-page="index">Inicio</button>
+      <button data-page="carta-restaurante">Carta</button>
+      <button data-page="reservas">Reservas</button>
+      <button data-page="contacto">Contacto</button>
+      <button data-page="login">Iniciar Sesión</button>
     </nav>
     
-    <button aria-label="Abrir-menú">
+    <button aria-label="Abrir-menú" class="btn-menu-toggle">
       <img src="img/Icons/menu.png" alt="menu">
     </button>
 
@@ -30,87 +33,86 @@
 
   <main>
 
-    <section class="intro-section">
+      
+      <section class="intro-section">
 
-      <h1 class="site-title">BURGER POINT</h1>
-      <p class="slogan">"La mejor hamburguesa de la ciudad"</p>
-      <img src="img/img-intro.png" alt="img-intro" class="intro-img"> 
+        <h1 class="site-title">BURGER POINT</h1>
+        <p class="slogan">"La mejor hamburguesa de la ciudad"</p>
+        <img src="img/img-intro.png" alt="img-intro" class="intro-img"> 
 
-      <div class="separar">
-        <p class="intro-description">
-          Bienvenidos a Burger Point, donde cada hamburguesa es una obra maestra. Utilizamos carne 100% premium, En BURGER POINT no solo encontrarás hamburguesas irresistibles, sino una experiencia completa. Nuestra página web está diseñada para que puedas explorar fácilmente nuestro menú, hacer tus reservas en segundos y ponerte en contacto con nosotros sin complicaciones.
-        </p>
-        <button class="btn-reservations">Reservas</button>
-        <button class="btn-contact">Información de contacto</button>
-      </div>
+        <div class="separar">
+          <p class="intro-description">
+            Bienvenidos a Burger Point, donde cada hamburguesa es una obra maestra. Utilizamos carne 100% premium, En BURGER POINT no solo encontrarás hamburguesas irresistibles, sino una experiencia completa. Nuestra página web está diseñada para que puedas explorar fácilmente nuestro menú, hacer tus reservas en segundos y ponerte en contacto con nosotros sin complicaciones.
+          </p>
+          <button class="btn-reservations">Reservas</button>
+          <button class="btn-contact">Información de contacto</button>
+        </div>
+
+      </section>
+    
+      <section class="menu-section">
+
+        <h2>Menu del dia</h2>
+        <p>Hamburguesas mas populares y recomendadas</p>
+
+        <div class="menu-list">
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+          <article class="menu-itemm">
+            <img src="img/img-burger-menu.jpg" alt="recomendadas">
+            <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
+            <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
+            <p class="menu-item-price">12,00€</p>
+            <button class="btn-order">Ordenar</button>
+          </article>
+
+        </div>
+
+      </section>
 
     </section>
-    
-    <section class="menu-section">
-
-      <h2>Menu del dia</h2>
-      <p>Hamburguesas mas populares y recomendadas</p>
-
-      <div class="menu-list">
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-        <article class="menu-item">
-          <img src="img/img-burger-menu.jpg" alt="recomendadas">
-          <h3 class="menu-item-title">BBQ BACON DELUXE</h3>
-          <p class="menu-item-description">Bacon crujiente 180g, queso ahumado, area de cebolla y salsa picante</p>
-          <p class="menu-item-price">12,00€</p>
-          <button class="btn-order">Ordenar</button>
-        </article>
-
-      </div>
-
-    </section>
-    
-
-    <button class="btn-menu"><a href="carta-restaurante/carta-restaurante.html"> Ir al Menú</a></button>
-    <!-- <a href="carta-restaurante.html"><button>Ir al Menú</button></a> -->
-    <!-- https://picsum.photos/60/40 -->
 
   </main>
+
 
   <footer>
 
@@ -132,8 +134,10 @@
 
 
   </footer>
-  
 
+  <script src="js/menu.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/datos.js"></script>
 
   
 

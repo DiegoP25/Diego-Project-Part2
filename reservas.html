@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/header_and_footer.css">
+    <link rel="stylesheet" href="css/reservas.css">
+    <link rel="stylesheet" href="css/carta-restaurante.css">
+
+</head>
+<body>
+    
+  <header>
+
+    <button data-page="index" class="logo-btn">
+      <img src="./img/logo-principal/burger-point-fondo-claro.png" alt="logo-principal">
+    </button>
+
+    <nav class="main-nav"> <!--data-page="home" es una referencia al ID home--->
+    <!--es como decir: cuando se haga click en este botón, se mostrará la sección con id="home"-->
+      <button data-page="index">Inicio</button>
+      <button data-page="carta-restaurante">Carta</button>
+      <button data-page="reservas">Reservas</button>
+      <button data-page="contacto">Contacto</button>
+      <button data-page="login">Iniciar Sesión</button>
+    </nav>
+    
+    <button aria-label="Abrir-menú" class="btn-menu-toggle">
+      <img src="img/Icons/menu.png" alt="menu">
+    </button>
+
+  </header>
+
+  
+  <main>
+
+     <h1 class="reservas-title">RESERVAS</h1>
+
+    <div class="info-box">
+      <h2>Información importante</h2>
+      <ul>
+        <li>Horario de atención: <strong>8h a 14h</strong> y <strong>17h a 20h</strong></li>
+        <li>Reservas para grupos de <strong>1 a 20 personas</strong></li>
+        <li>Tiempo de tolerancia: <strong>15 minutos</strong></li>
+        <li>Confirmación por <strong>email</strong> o <strong>teléfono</strong></li>
+      </ul>
+    </div>
+
+    <form id="form-reserva" class="reservas-form" novalidate>
+      <div>
+          <label for="nombre">Nombre Completo</label>
+          <input type="text" name="nombre" id="nombre" autofocus>
+          <span class="error"></span>
+      </div>
+      
+      <div>
+          <label for="fecha">Fecha</label>
+          <input type="date" name="fecha" id="fecha">
+          <span class="error"></span>
+      </div>
+      
+      <div>
+          <label for="hora">Hora</label>
+          <input type="time" name="hora" id="hora">
+          <span class="error"></span>
+      </div>
+      <div>
+          <label for="personas">Número de Personas</label>
+          <input type="number" name="personas" id="personas" min="1" max="20">
+          <span class="error"></span>
+      </div>
+     
+      <div>
+          <label for="telefono">Teléfono</label>
+          <input type="text" name="telefono" id="telefono">
+          <span class="error"></span>
+      </div>
+      
+      <div>
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email">
+          <span class="error"></span>
+      </div>
+     
+      <button type="submit" class="btn-confirmar">Confirmar Reserva</button>
+    </form>
+    <div id="confirmacion" class="hidden"></div>
+
+  </main>
+
+
+  <footer>
+
+    <nav class="footer-links">
+      <a href="">Ir al Menú</a>
+      <a href="">Contactanos</a>
+      <a href="">Sobre Nosotros</a>
+    </nav>
+
+    <section class="footer-social">
+      <h3>Siguenos en las Redes</h3>
+      <nav>
+        <a href=""><img src="img/Icons/logotipo-de-instagram.png" alt="Instragram"></a>
+        <a href=""><img src="img/Icons/logotipo-de-x.png" alt="X"></a>
+        <a href=""><img src="img/Icons/logotipo-de-facebook.png" alt="Facebook"></a>
+        <a href=""><img src="img/Icons/logotipo-de-youtube.png" alt="Youtube"></a>
+      </nav>
+    </section>
+
+
+  </footer>
+
+  <script src="js/reservas.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/menu.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: red; */
+}
+
+:root{
+  --Bistre: #402512;
+  --Engineering-orange: #C62300;
+  --Orange-web: #F4A30A;
+  --Beige: #FBFDE7;
+}
+
+
+
+main{
+    background-color: var(--Beige);
+    padding: 20px;
+}
+
+.reservas-title, .info-box{
+    text-align: center;
+}
+
+.info-box{
+    /* background-color: var(--Beige); */
+    border: 3px solid var(--Engineering-orange);
+    border-radius: 10px;
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#form-reserva{
+    width: 90%;
+    margin: 0 auto;
+    max-width: 600px;
+    /* background-color: lightblue; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* gap: 1px; */
+    /* align-items: center; */
+}
+
+input{
+    display: block;
+    /* border: 1px solid var(--Bistre); */
+    border-radius: 5px;
+    padding: 2px;
+    margin-bottom: 10px;
+} 
+
+#form-reserva div:nth-child(1){
+    grid-column: span 2; /* ocupa toda la fila */
+}
+
+#form-reserva div:nth-child(1) input {
+    width: 100%;
+}
+
+#form-reserva div:nth-child(2){
+     grid-column: span 1;
+}
+
+#form-reserva div:nth-child(2) input{
+    width: 95%;
+}
+
+
+#form-reserva div:nth-child(3){
+     grid-column: span 1;
+}
+
+#form-reserva div:nth-child(3) input{
+    width: 95%;
+}
+
+
+#form-reserva div:nth-child(4){
+     grid-column: span 1;
+}
+
+#form-reserva div:nth-child(4) input{
+    width: 95%;
+}
+
+
+#form-reserva div:nth-child(5){
+     grid-column: span 1;
+}
+
+#form-reserva div:nth-child(5) input{
+    width: 95%;
+}
+
+
+#form-reserva div:nth-child(6){
+    grid-column: span 2;
+}
+
+#form-reserva div:nth-child(6) input{
+    width: 100%;
+}
+
+#form-reserva .btn-confirmar{
+     grid-column: span 2;
+    background-color: var(--Engineering-orange);
+    color: var(--Beige);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.error-input {
+    border: 2px solid red !important;
+}
+
+.ok-input {
+    border: 2px solid green !important;
+}
+
+
+.shake {
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-4px); }
+    50% { transform: translateX(4px); }
+    75% { transform: translateX(-4px); }
+    100% { transform: translateX(0); }
+}
+
+
+
+@media(min-width: 577px) and (max-width: 1024px){ /*tablet*/
+    #form-reserva{
+        /* max-width: 600px; */
+    }
+
+}
+
+
+
+
+@media (min-width: 900px){ /*PC*/
+   
+    #form-reserva{
+        padding: 20px 0;
+    }
+
+
+}

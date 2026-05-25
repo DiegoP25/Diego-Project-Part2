@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/header_and_footer.css">
+    <link rel="stylesheet" href="css/contacto.css">
+      <link rel="stylesheet" href="css/carta-restaurante.css">
+
+</head>
+<body>
+    
+  <header>
+
+    <button data-page="index" class="logo-btn">
+      <img src="./img/logo-principal/burger-point-fondo-claro.png" alt="logo-principal">
+    </button>
+
+    <nav class="main-nav"> <!--data-page="home" es una referencia al ID home--->
+    <!--es como decir: cuando se haga click en este botón, se mostrará la sección con id="home"-->
+      <button data-page="index">Inicio</button>
+      <button data-page="carta-restaurante">Carta</button>
+      <button data-page="reservas">Reservas</button>
+      <button data-page="contacto">Contacto</button>
+      <button data-page="login">Iniciar Sesión</button>
+    </nav>
+    
+    <button aria-label="Abrir-menú" class="btn-menu-toggle">
+      <img src="img/Icons/menu.png" alt="menu">
+    </button>
+
+  </header>
+
+  
+  <main>
+
+
+    <!-- contacto -->
+    <section id="contacte" class="page-section hidden contacto-section">
+
+      <h2 class="contacto-title">INFORMACIÓN DE CONTACTO</h2>
+
+      <div class="contacto-box">
+
+        <div class="contacto-item">
+          <h3>Dirección</h3>
+          <p>Av. principal 123, España Centro</p>
+          <p>Mahón, Menorca</p>
+        </div>
+
+        <div class="contacto-item">
+          <h3>Teléfono</h3>
+          <p>123 456 789</p>
+        </div>
+
+        <div class="contacto-item">
+          <h3>Email</h3>
+          <p>contacto@burgerpoint.com</p>
+        </div>
+
+        <div class="contacto-item">
+          <h3>Horario de Atención</h3>
+          <p>8h a 14h</p>
+          <p>17h a 20h</p>
+        </div>
+
+      </div>
+
+      <div class="contacto-social-item">
+        <h3>Redes Sociales</h3>
+        <div class="social-item">
+          <img src="" alt="" class="social-icon">
+          <div class="social-text">
+            <p>Facebook</p>
+            <p>@burgerpoint</p>
+          </div>
+        </div>
+        <div class="social-item">
+          <img src="" alt="" class="social-icon">
+          <div class="social-text">
+            <p>Instagram</p>
+            <p>@burgerpoint</p>
+          </div>
+        </div>
+        <div class="social-item">
+          <img src="" alt="" class="social-icon">
+          <div class="social-text">
+            <p>X</p>
+            <p>@burgerpoint</p>
+          </div>
+        </div>
+        <div class="social-item">
+          <img src="" alt="" class="social-icon">
+          <div class="social-text">
+            <p>Tiktok</p>
+            <p>@burgerpoint</p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <form id="form-contacto" class="contacto-form">
+
+        <h3 class="contacto-form-title">Envianos un Mensaje</h3>
+
+        <div class="contacto-form-item1">
+            <label for="nombre-contacto">Nombre Completo</label>
+            <input type="text" name="nombre-contacto" id="nombre-contacto">
+        </div>
+        
+        <div class="contacto-form-item2">
+            <label for="email-contacto">email</label>
+            <input type="email" name="email-contacto" id="email-contacto">
+        </div>
+        
+        <div class="contacto-form-item3">
+            <label for="telefono-contacto">telefono</label>
+            <input type="text" name="telefono-contacto" id="telefono-contacto">
+        </div>
+
+        <div class="contacto-form-item4">
+            <label for="mensaje-contacto">Mensaje</label>
+            <textarea name="mensaje-contacto" id="mensaje-contacto" cols="20" rows="5"></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar-mensaje">Enviar Mensaje</button>
+
+
+      </form>
+      
+      <section class="linea-separadora"></section>
+
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2770.4157032082107!2d4.252140475455678!3d39.88747408768255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1295879499ca9293%3A0x67689d7fe11f1c6f!2sIES%20Joan%20Ramis%20i%20Ramis!5e1!3m2!1ses-419!2ses!4v1779741023951!5m2!1ses-419!2ses" 
+        width="100%" 
+        height="350" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      
+    </section>
+
+  </main>
+
+  
+  <footer>
+
+    <nav class="footer-links">
+      <a href="">Ir al Menú</a>
+      <a href="">Contactanos</a>
+      <a href="">Sobre Nosotros</a>
+    </nav>
+
+    <section class="footer-social">
+      <h3>Siguenos en las Redes</h3>
+      <nav>
+        <a href=""><img src="img/Icons/logotipo-de-instagram.png" alt="Instragram"></a>
+        <a href=""><img src="img/Icons/logotipo-de-x.png" alt="X"></a>
+        <a href=""><img src="img/Icons/logotipo-de-facebook.png" alt="Facebook"></a>
+        <a href=""><img src="img/Icons/logotipo-de-youtube.png" alt="Youtube"></a>
+      </nav>
+    </section>
+
+
+  </footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/menu.js"></script>
+
+  
+
+</body>
+</html>

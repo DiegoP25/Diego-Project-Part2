@@ -28,7 +28,28 @@ header{
 
 /*ocultar barra naevegación*/
 header nav{
-  display: none;
+  display: none; 
+}
+
+header nav button{
+  color: var(--Bistre);
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+header nav button:hover{
+  /* text-decoration: underline; */
+}
+
+/* botón "Iniciar sesión" (5º botón) */
+header nav button:nth-of-type(5){
+  line-height: normal;
+  background-color: var(--Bistre);
+  color: var(--Beige);
+  border-radius: 1em;
+  padding: 4px 8px;
 }
 
 header img[alt="logo-principal"]{
@@ -136,19 +157,32 @@ footer{
 
 @media (min-width: 1025px){ /*PC*/
 
-    /*header*/    
-    header nav{
-        display: initial;
-        position: absolute;
-        right: 5%;
-    }
+      header nav{
+      display: inline-block;
+      position: absolute;
+      right: 5%;
+      }
+
+      header nav button{
+          padding-left: 28px;
+      }
+
+      header nav button:nth-of-type(5){
+          margin-left: 20px;
+      }  
+
+      header img[alt="menu"],
+      .btn-menu-toggle{
+          display: none;
+      }
+
 
     header nav a{
         padding-left: 28px;
     }
 
     header nav a:nth-of-type(4){
-        margin-left: 15px;
+        margin-left: 20px;
     }  
 
     header img[alt="menu"]{
@@ -158,7 +192,7 @@ footer{
     
     /*footer*/
     footer{
-        padding: 10px 0 0 5%;
+        /* padding: 10px 0 0 5%; */
     }
 
     .footer-links a{
